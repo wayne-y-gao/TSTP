@@ -6,7 +6,7 @@ The current note approaches the problem through time series econometrics, harmon
 
 Current repository contents include:
 
-- `twin_prime_unit_circle_results_revised10.pdf`
+- `Note260327.pdf`
 
 Associated Substack post:
 
